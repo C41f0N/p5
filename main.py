@@ -8,9 +8,9 @@ CANVAS_HEIGHT = 1080
 GRID_CELL_SIZE = 60  # Grid cell size in pixels (square cells) - images fit inside this
 RANDOMNESS = 1  # 0 to 1: probability of placing an image in each cell (0=none, 1=all)
 POSITION_OFFSET = 9  # Random offset from center of each grid cell in pixels
-OUTLINE_ONLY = True  # True = draw square outlines only, False = draw images
-BG_COLOR = (77, 44, 4) # Light Brown - Background
-IMG_COLOR = (101, 67, 33, 255)   # Dark Brown - Tint for images (fully opaque)
+OUTLINE_ONLY = False  # True = draw square outlines only, False = draw images
+BG_COLOR = (153, 218, 255) # Light Brown - Background
+IMG_COLOR = (255, 194, 194, 255)   # Dark Brown - Tint for images (fully opaque)
 OUTPUT_FILE = "output.png"
 
 images = []
@@ -94,7 +94,7 @@ def draw():
                 else:
                     # Draw image normally
                     image_mode(CENTER)
-                    tint(*IMG_COLOR)
+                    fill(*IMG_COLOR)
                     image(img, 0 - img_size / 2, 0 - img_size / 2, img_size, img_size)
                 
                 pop()
